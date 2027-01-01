@@ -26,6 +26,8 @@ Earlier versions are under [Releases](https://github.com/quran13mushaf/quran13-a
 1. Download the Windows installer above and open it.
 2. If Windows SmartScreen says it protected your PC, click **More info**, then **Run anyway** (the installer isn't signed).
 3. Choose where to install it and finish. Quran 13 Line is then in the Start menu.
+4. Open the app. The Quran pages download by themselves (197 MB with the recitation model). You can read at once, and an
+   interrupted download carries on where it stopped. On your phone's internet, press **Pause** if you would rather wait for Wi-Fi.
 
 A new version installs over the old one and keeps your plan, bookmarks and progress.
 
