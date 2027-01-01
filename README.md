@@ -44,10 +44,8 @@ signed with your own Apple Account. For an iPhone or iPad with iOS 17 or newer:
 3. Drop the IPA file into Sideloadly, choose your iPhone and press **Start**.
 4. On the iPhone: **Settings → Privacy & Security → Developer Mode**, switch it on and restart when asked. Then **Settings → General →
    VPN & Device Management**, tap your Apple Account and **Trust**.
-5. Open the app, then **More → Page → Download the printed Mushaf** (165 MB, best on Wi-Fi; keep the app open until it is done).
-
-**The iPhone and iPad file is version 0.9.12 for now,** one step behind Android and Windows. The newer one, with the pages coming by
-themselves, takes its place here once it has passed its tests.
+5. Open the app. The Quran pages download by themselves (197 MB with the recitation model): straight away on Wi-Fi, and on mobile
+   data it asks first. You can read at once. Keep the app open until they are all there if you can: then it is quickest.
 
 **With a free Apple Account, Apple lets the app run for 7 days.** Then put it on again the same way, over the old one: don't delete the app
 first, because that deletes your plan, bookmarks and progress. A new version goes on the same way. Signing in with Google for
