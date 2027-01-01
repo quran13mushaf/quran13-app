@@ -16,7 +16,8 @@ Earlier versions are under [Releases](https://github.com/quran13mushaf/quran13-a
 1. Tap the download link above on your Android phone or tablet.
 2. Open the downloaded file. If Android asks, allow installing apps from this source (for example Chrome).
 3. If Google Play Protect says it's an unknown app, tap **More details**, then **Install anyway**.
-4. Open the app, then **Settings → Page → Download the printed Mushaf** (165 MB, best on Wi-Fi).
+4. Open the app. The Quran pages download by themselves (197 MB with the recitation model): straight away on Wi-Fi, and on
+   mobile data it asks first. You can read at once, and an interrupted download carries on where it stopped.
 5. Optional: **Settings → Recite → Check my recitation** downloads Muaalem (about 120 MB), an AI model that checks
    pronunciation and Tajweed after you recite. It can make mistakes and is not a replacement for a teacher.
 
